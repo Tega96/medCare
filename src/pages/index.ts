@@ -1,0 +1,8 @@
+export { default as Cart } from './Cart'
+export { default as DoctorDashboard } from './DoctorDashboard'
+export { default as DoctorSearch } from './DoctorSearch'
+export { default as NotFound } from './NotFound'
+export { default as PatientDashboard } from './PatientDashboard'
+export { default as Payment } from './Payment'
+export { default as LandingPage } from './LandingPage/LandingPage'
+export { default as Phamacy } from './Phamacy'
